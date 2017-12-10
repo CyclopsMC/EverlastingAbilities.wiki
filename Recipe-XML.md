@@ -23,5 +23,6 @@ This is an example of an xml file containing a recipe for crafting a Speed 3 Abi
 ```
 
 You can refer to ability totems like this: `everlastingabilities:abilityTotem_[abilityname]_[level]`.
+Levels start counting from 1.
 
 Feel free to open an issue or contact the developers if you require more information about this.
