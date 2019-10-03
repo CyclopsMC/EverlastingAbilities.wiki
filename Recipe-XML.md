@@ -1,3 +1,5 @@
+**Note: The Recipe XML system has been deprecated in 1.14 in favor of Vanilla recipe JSON files**
+
 From the moment this mod is loaded, a folder ``everlastingabilities`` will be created in the configuration folder.
 You can place any ``*.xml`` inside this folder. You can choose your own folder hierarchy inside this folder, so ``everlastingabilities/folder1/folder2/recipes.xml`` will also be loaded.
 
