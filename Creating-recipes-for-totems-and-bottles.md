@@ -4,7 +4,7 @@ These recipes can be added to your world by [creating a custom data pack](https:
 If you want to use totems or bottles from this mod as input and/or output in any of these recipes,
 that can be done by using the `"nbt"` entry within the recipe JSON files.
 
-For example, the JSON recipe below adds a recipe that converts three white dye items into an ability totem containing the jump boost ability of level 5:
+For example, the JSON recipe below adds a recipe that converts three white dye items into an ability totem containing the jump boost ability of level 5 and the speed ability of level 2:
 ```json
 {
   "type": "minecraft:crafting_shaped",
@@ -23,6 +23,10 @@ For example, the JSON recipe below adds a recipe that converts three white dye i
         {
           "name": "everlastingabilities:jump_boost",
           "level": 5
+        },
+        {
+          "name": "everlastingabilities:speed",
+          "level": 2
         }
       ]
     }
