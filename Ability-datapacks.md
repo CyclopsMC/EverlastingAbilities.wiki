@@ -45,7 +45,19 @@ The table below summarizes these types, and later sections in this wiki explain 
 
 ### Common properties
 
-TODO
+The table below summarizes all JSON properties that can be used for all ability types.
+
+| Name | Description |
+|------|-------------|
+| `type` | Indicates the type of the ability |
+| `name` | The unlocalized name of the ability. If this name with `.info` prefix is available as well, that will be used as description. |
+| `rarity` | Rarity of the ability: `common`, `uncommon`, `rare`, `epic` |
+| `max_level` | The maximum level this ability can have. |
+| `xp_per_level` | The number of XP that is required to enable one level of this ability. |
+| `obtainable_on_player_spawn` | If this ability could be obtained when the player first spawns. |
+| `obtainable_on_mob_spawn` | If this ability can spawn at a mob. |
+| `obtainable_on_craft` | If this ability can be obtained when recycling Ability Totems. |
+| `obtainable_on_loot` | If this ability can be found in loot chests. |
 
 ### Effect type
 
