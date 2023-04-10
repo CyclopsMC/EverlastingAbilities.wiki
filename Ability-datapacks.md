@@ -65,10 +65,10 @@ The table below summarizes all JSON properties that can be used for effect abili
 
 | Name | Description |
 |------|-------------|
+| `effect` | The [effect id](https://minecraft.fandom.com/wiki/Effect#Effect_list). |
 | `target` | If effects target the player or surrounding mobs: `self`, `radius` |
 | `targets_friendly_mobs` | If this ability can also target friendly mobs. _(only for `radius`)_ |
 | `radius_factor` | The radius in number of blocks, that will be multiplied by the ability level. _(only for `radius`)_ |
-| `effect` | The [effect id](https://minecraft.fandom.com/wiki/Effect#Effect_list). |
 | `tick_modulus` | TODO |
 | `amplifier_factor` | TODO |
 | `level_based_duration` | TODO |
