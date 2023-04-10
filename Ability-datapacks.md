@@ -30,7 +30,18 @@ All default abilities are created at `data/everlastingabilities/everlastingabili
 
 ## Ability types
 
-TODO
+Different ability types are available in this mod (and other mods may add support for other types), which are identified by the `"type"` entry in JSON files.
+The table below summarizes these types, and later sections in this wiki explain further details on them.
+
+| Type | Description |
+|------|-------------|
+| `everlastingabilities:effect`| Abilities that add an [effect](https://minecraft.fandom.com/wiki/Effect) to the player or surrounding entities. |
+| `everlastingabilities:special_bonemealer` | Special ability that adds a bonemealing effect. |
+| `everlastingabilities:special_fertility` | Special ability that fertilizes surroundings. |
+| `everlastingabilities:special_flight` | Special ability that enables flight-mode. |
+| `everlastingabilities:special_magnetize` | Special ability that attracts items. |
+| `everlastingabilities:special_power_stare` | Special ability that pushes away other mobs when shift-looking. |
+| `everlastingabilities:special_step_assist` | Special ability that enables step-assist. |
 
 ### Common properties
 
