@@ -76,7 +76,25 @@ The table below summarizes all JSON properties that can be used for effect abili
 
 ### Special type
 
-TODO
+The following special ability types have custom properties:
+
+#### Magnetize
+
+| Name | Description | Default |
+|------|-------------|---------|
+| `move_xp` | If XP orbs should also be attracted. | `true` |
+
+#### Power Stare
+
+| Name | Description | Default |
+|------|-------------|---------|
+| `require_sneak` | If the player must sneak before the ability can be used. | `true` |
+
+#### Step Assist
+
+| Name | Description | Default |
+|------|-------------|---------|
+| `force_default_step_height` | If the default `0.6` step height should be forcefully set when this ability is disabled. This can resolve mod conflicts. | `true` |
 
 ## Default abilities
 
