@@ -67,12 +67,12 @@ The table below summarizes all JSON properties that can be used for effect abili
 |------|-------------|
 | `effect` | The [effect id](https://minecraft.fandom.com/wiki/Effect#Effect_list). |
 | `target` | If effects target the player or surrounding mobs: `self`, `radius` |
-| `targets_friendly_mobs` | If this ability can also target friendly mobs. _(only for `radius`)_ |
-| `radius_factor` | The radius in number of blocks, that will be multiplied by the ability level. _(only for `radius`)_ |
-| `tick_modulus` | TODO |
-| `amplifier_factor` | TODO |
-| `level_based_duration` | TODO |
-| `duration_factor` | TODO |
+| `targets_friendly_mobs` | If this ability can also target friendly mobs. _(only for `radius`)_ _(default: `true`)_ |
+| `radius_factor` | The radius in number of blocks, that will be multiplied by the ability level. _(only for `radius`)_ _(default: `2`)_ |
+| `tick_modulus` | After how many ticks the effect should be applied. _(default: `10`)_ |
+| `level_based_duration` | If true, the duration of an effect is based on `level / max_level * duration_factor`. If false, duration is `tick_modulus * duration_factor`. _(default: `false`)_ |
+| `duration_factor` | The multiplier for durations. _(default: `5`)_ |
+| `amplifier_factor` | A multiplier for the effect's amplifier. _(default: `1`)_ |
 
 ### Special type
 
