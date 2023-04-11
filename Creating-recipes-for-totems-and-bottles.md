@@ -21,11 +21,11 @@ For example, the JSON recipe below adds a recipe that converts three white dye i
     "nbt": {
       "everlastingabilities:abilityStoreStack": [
         {
-          "name": "everlastingabilities:jump_boost",
+          "name": "everlastingabilities:effect/jump_boost",
           "level": 5
         },
         {
-          "name": "everlastingabilities:speed",
+          "name": "everlastingabilities:effect/speed",
           "level": 2
         }
       ]
@@ -58,40 +58,10 @@ Each array entry represents one ability that is contained in the totem or bottle
 For example, the following entry represents the jump boost ability of level 5:
 ```json
 {
-  "name": "everlastingabilities:jump_boost",
+  "name": "everlastingabilities:effect/jump_boost",
   "level": 5
 }
 ```
 
-Below, you can find a list of all available abilities:
-```
-everlastingabilities:absorbtion
-everlastingabilities:blindness
-everlastingabilities:bonemealer
-everlastingabilities:fertility
-everlastingabilities:fire_resistance
-everlastingabilities:flight
-everlastingabilities:glowing
-everlastingabilities:haste
-everlastingabilities:hunger
-everlastingabilities:invisibility
-everlastingabilities:jump_boost
-everlastingabilities:levitation
-everlastingabilities:luck
-everlastingabilities:magnetize
-everlastingabilities:mining_fatigue
-everlastingabilities:night_vision
-everlastingabilities:poison
-everlastingabilities:power_stare
-everlastingabilities:regeneration
-everlastingabilities:resistance
-everlastingabilities:saturation
-everlastingabilities:slowness
-everlastingabilities:speed
-everlastingabilities:step_assist
-everlastingabilities:strength
-everlastingabilities:unluck
-everlastingabilities:water_breathing
-everlastingabilities:weakness
-everlastingabilities:wither
-```
+You can find a list of all available abilities [here](https://github.com/CyclopsMC/EverlastingAbilities/wiki/Ability-datapacks#default-abilities).
+
