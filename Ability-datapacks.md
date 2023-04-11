@@ -98,4 +98,40 @@ The following special ability types have custom properties:
 
 ## Default abilities
 
-TODO
+The default datapack contains the following abilities:
+
+* `everlastingabilities:effect/absorption`
+* `everlastingabilities:effect/bad_omen`
+* `everlastingabilities:effect/blindness`
+* `everlastingabilities:effect/conduit_power`
+* `everlastingabilities:effect/dolphins_grace`
+* `everlastingabilities:effect/fire_resistance`
+* `everlastingabilities:effect/glowing`
+* `everlastingabilities:effect/haste`
+* `everlastingabilities:effect/hunger`
+* `everlastingabilities:effect/invisibility`
+* `everlastingabilities:effect/jump_boost`
+* `everlastingabilities:effect/levitation`
+* `everlastingabilities:effect/luck`
+* `everlastingabilities:effect/mining_fatigue`
+* `everlastingabilities:effect/nausea`
+* `everlastingabilities:effect/night_vision`
+* `everlastingabilities:effect/poison`
+* `everlastingabilities:effect/regeneration`
+* `everlastingabilities:effect/resistance`
+* `everlastingabilities:effect/saturation`
+* `everlastingabilities:effect/slow_falling`
+* `everlastingabilities:effect/slowness`
+* `everlastingabilities:effect/speed`
+* `everlastingabilities:effect/strength`
+* `everlastingabilities:effect/unluck`
+* `everlastingabilities:effect/water_breathing`
+* `everlastingabilities:effect/weakness`
+* `everlastingabilities:effect/wither`
+* `everlastingabilities:special/bonemealer`
+* `everlastingabilities:special/fertility`
+* `everlastingabilities:special/flight`
+* `everlastingabilities:special/magnetize`
+* `everlastingabilities:special/power_stare`
+* `everlastingabilities:special/step_assist`
+
