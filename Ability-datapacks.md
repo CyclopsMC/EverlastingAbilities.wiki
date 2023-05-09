@@ -103,6 +103,7 @@ The default datapack contains the following abilities:
 
 * `everlastingabilities:effect/absorption`
 * `everlastingabilities:effect/bad_omen`
+* `everlastingabilities:effect/bad_omen_self`
 * `everlastingabilities:effect/blindness`
 * `everlastingabilities:effect/conduit_power`
 * `everlastingabilities:effect/dolphins_grace`
