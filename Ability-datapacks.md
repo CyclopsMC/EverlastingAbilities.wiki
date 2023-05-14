@@ -59,7 +59,7 @@ The table below summarizes all JSON properties that can be used for all ability 
 | `obtainable_on_mob_spawn` | If this ability can spawn at a mob. | `true` |
 | `obtainable_on_craft` | If this ability can be obtained when recycling Ability Totems. | `true` |
 | `obtainable_on_loot` | If this ability can be found in loot chests. | `true` |
-| `condition` | The condition under which this ability should be available. See more information later in this wiki. | / |
+| `condition` | The condition under which this ability should be available. [Read more here.](#conditional-abilities) | / |
 
 ### Effect type
 
