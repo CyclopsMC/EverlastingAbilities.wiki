@@ -59,6 +59,7 @@ The table below summarizes all JSON properties that can be used for all ability 
 | `obtainable_on_mob_spawn` | If this ability can spawn at a mob. | `true` |
 | `obtainable_on_craft` | If this ability can be obtained when recycling Ability Totems. | `true` |
 | `obtainable_on_loot` | If this ability can be found in loot chests. | `true` |
+| `condition` | The condition under which this ability should be available. See more information later in this wiki. | / |
 
 ### Effect type
 
@@ -96,6 +97,29 @@ The following special ability types have custom properties:
 | Name | Description | Default |
 |------|-------------|---------|
 | `force_default_step_height` | If the default `0.6` step height should be forcefully set when this ability is disabled. This can resolve mod conflicts. | `true` |
+
+### Conditional abilities
+
+By adding a `condition` to an ability, you can make it so that an ability will only be registered if certain criteria are made.
+For example, you can make an ability only available to players if the `cyclopscore` mod is available as follows:
+
+```json
+{
+  "type": "everlastingabilities:special_bonemealer",
+  "name": "ability.everlastingabilities.bonemealer",
+  "rarity": "uncommon",
+  "max_level": 5,
+  "xp_per_level": 30,
+  "condition": {
+    "type": "forge:mod_loaded",
+    "modid": "cyclopscore"
+  }
+}
+```
+
+If no condition is defined, the ability will always be enabled.
+
+You can define more complex conditions by making use of [Forge's built-in conditions](https://docs.minecraftforge.net/en/1.19.x/resources/server/conditional/#conditions). This includes other condition types that may be registered by other mods.
 
 ## Default abilities
 
