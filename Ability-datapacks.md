@@ -27,7 +27,7 @@ Below, you can find an example of the Absorption ability, which is based on the 
 In order to target add abilities, your new datapack must be created at `data/<datapack_namespace>/everlastingabilities/abilities/`.
 
 All default abilities are created at `data/everlastingabilities/everlastingabilities/abilities/`, and can therefore be overridden at this location.
-For example, overriding the absorption effect requires creating a new file at `<world-root>/datapacks/<datapack-name>/data/everlastingabilities/everlastingabilities/abilities/absorption.json`.
+For example, overriding the absorption effect requires creating a new file at `<world-root>/datapacks/<datapack-name>/data/everlastingabilities/everlastingabilities/abilities/effect/absorption.json`.
 
 ## Ability types
 
