@@ -26,9 +26,20 @@ Below, you can find an example of the Absorption ability, which is based on the 
 
 In order to target add abilities, your new datapack must be created at `data/<datapack_namespace>/everlastingabilities/abilities/`.
 
+## Overriding or modifying abilities
+
 All default abilities are created at `data/everlastingabilities/everlastingabilities/abilities/`, and can therefore be overridden at this location.
+
 For example, overriding the absorption effect requires creating a new file at `<world-root>/datapacks/<datapack-name>/data/everlastingabilities/everlastingabilities/abilities/effect/absorption.json`.
-All default locations can be found [here](#default-abilities).
+All default locations can be found [here](#default-abilities), and [can be viewed here](https://github.com/CyclopsMC/EverlastingAbilities/tree/master-1.20/src/main/resources/data/everlastingabilities/everlastingabilities/abilities).
+
+To fully disable an ability, the following fields can be set to `false`:
+```
+  "obtainable_on_player_spawn": false,
+  "obtainable_on_mob_spawn": false,
+  "obtainable_on_craft": false,
+  "obtainable_on_loot": false,
+```
 
 ## Ability types
 
