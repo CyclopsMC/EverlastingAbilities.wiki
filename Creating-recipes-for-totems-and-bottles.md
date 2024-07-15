@@ -18,17 +18,11 @@ For example, the JSON recipe below adds a recipe that converts three white dye i
   },
   "result": {
     "item": "everlastingabilities:ability_totem",
-    "nbt": {
-      "everlastingabilities:abilityStoreStack": [
-        {
-          "name": "everlastingabilities:effect/jump_boost",
-          "level": 5
-        },
-        {
-          "name": "everlastingabilities:effect/speed",
-          "level": 2
-        }
-      ]
+    "components": {
+      "everlastingabilities:ability_store": {
+        "everlastingabilities:effect/jump_boost": 5,
+        "everlastingabilities:effect/speed": 2
+      }
     }
   }
 }
