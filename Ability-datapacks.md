@@ -115,12 +115,6 @@ The following special ability types have custom properties:
 |------|-------------|---------|
 | `require_sneak` | If the player must sneak before the ability can be used. | `true` |
 
-#### Step Assist
-
-| Name | Description | Default |
-|------|-------------|---------|
-| `force_default_step_height` | If the default `0.6` step height should be forcefully set when this ability is disabled. This can resolve mod conflicts. | `true` |
-
 ### Conditional abilities
 
 By adding a `condition` to an ability, you can make it so that an ability will only be registered if certain criteria are made.
