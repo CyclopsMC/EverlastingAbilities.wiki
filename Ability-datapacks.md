@@ -136,7 +136,7 @@ For example, you can make an ability only available to players if the `cyclopsco
 
 If no condition is defined, the ability will always be enabled.
 
-You can define more complex conditions by making use of [Forge's built-in conditions](https://docs.neoforged.net/docs/resources/server/conditions/). This includes other condition types that may be registered by other mods.
+You can define more complex conditions by making use of [NeoForge's built-in conditions](https://docs.neoforged.net/docs/resources/server/conditions/). This includes other condition types that may be registered by other mods.
 
 ## Default abilities
 
