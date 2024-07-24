@@ -49,7 +49,7 @@ The table below summarizes these types, and later sections in this wiki explain 
 | Type | Description |
 |------|-------------|
 | `everlastingabilities:effect`| Abilities that add an [effect](https://minecraft.fandom.com/wiki/Effect) to the player or surrounding entities. |
-| `everlastingabilities:attribute_modifier`| Abilities that add an [attribute](https://minecraft.fandom.com/wiki/Attribute) modifier to the player. |
+| `everlastingabilities:attribute_modifier`| Abilities that add an [attribute](https://minecraft.fandom.com/wiki/Attribute) modifier to the player. _(Since 2.1.0)_ |
 | `everlastingabilities:special_bonemealer` | Special ability that adds a bonemealing effect. |
 | `everlastingabilities:special_fertility` | Special ability that fertilizes surroundings. |
 | `everlastingabilities:special_flight` | Special ability that enables flight-mode. |
