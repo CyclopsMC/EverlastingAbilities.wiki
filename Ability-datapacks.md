@@ -49,6 +49,7 @@ The table below summarizes these types, and later sections in this wiki explain 
 | Type | Description |
 |------|-------------|
 | `everlastingabilities:effect`| Abilities that add an [effect](https://minecraft.fandom.com/wiki/Effect) to the player or surrounding entities. |
+| `everlastingabilities:attribute_modifier`| Abilities that add an [attribute](https://minecraft.fandom.com/wiki/Attribute) modifier to the player. |
 | `everlastingabilities:special_bonemealer` | Special ability that adds a bonemealing effect. |
 | `everlastingabilities:special_fertility` | Special ability that fertilizes surroundings. |
 | `everlastingabilities:special_flight` | Special ability that enables flight-mode. |
@@ -88,6 +89,16 @@ The table below summarizes all JSON properties that can be used for effect abili
 | `duration_factor` | The multiplier for durations. | `5` |
 | `amplifier_factor` | A multiplier for the effect's amplifier. | `1` |
 
+### Attribute modifier type
+
+The table below summarizes all JSON properties that can be used for attribute modifier abilities.
+
+| Name | Description | Default |
+|------|-------------|---------|
+| `attribute` | The [attribute id](https://minecraft.fandom.com/wiki/Attribute#Attributes). | / |
+| `amount_factor` | The amount to modify. | / |
+| `operation` | A multiplier for the effect's amplifier. | [`"add_value"`, `"add_multiplied_base"` or `"add_multiplied_total"`](https://minecraft.wiki/w/Attribute#Operations) |
+
 ### Special type
 
 The following special ability types have custom properties:
@@ -123,7 +134,7 @@ For example, you can make an ability only available to players if the `cyclopsco
   "max_level": 5,
   "xp_per_level": 30,
   "condition": {
-    "type": "forge:mod_loaded",
+    "type": "neoforge:mod_loaded",
     "modid": "cyclopscore"
   }
 }
@@ -131,22 +142,33 @@ For example, you can make an ability only available to players if the `cyclopsco
 
 If no condition is defined, the ability will always be enabled.
 
-You can define more complex conditions by making use of [Forge's built-in conditions](https://docs.minecraftforge.net/en/1.19.x/resources/server/conditional/#conditions). This includes other condition types that may be registered by other mods.
+You can define more complex conditions by making use of [Forge's built-in conditions](https://docs.neoforged.net/docs/resources/server/conditions/). This includes other condition types that may be registered by other mods.
 
 ## Default abilities
 
 The default datapack contains the following abilities:
 
+* `everlastingabilities:attribute_modifier/attack_steroids`
+* `everlastingabilities:attribute_modifier/block_range`
+* `everlastingabilities:attribute_modifier/entity_range`
+* `everlastingabilities:attribute_modifier/heart_gainer`
+* `everlastingabilities:attribute_modifier/hidden_chestplate`
+* `everlastingabilities:attribute_modifier/impacting_legs`
+* `everlastingabilities:attribute_modifier/knockback`
+* `everlastingabilities:attribute_modifier/swift_sneak`
 * `everlastingabilities:effect/absorption`
 * `everlastingabilities:effect/bad_omen`
 * `everlastingabilities:effect/bad_omen_self`
 * `everlastingabilities:effect/blindness`
 * `everlastingabilities:effect/conduit_power`
+* `everlastingabilities:effect/darkness`
 * `everlastingabilities:effect/dolphins_grace`
 * `everlastingabilities:effect/fire_resistance`
 * `everlastingabilities:effect/glowing`
 * `everlastingabilities:effect/haste`
+* `everlastingabilities:effect/hero_of_the_village`
 * `everlastingabilities:effect/hunger`
+* `everlastingabilities:effect/infested`
 * `everlastingabilities:effect/invisibility`
 * `everlastingabilities:effect/jump_boost`
 * `everlastingabilities:effect/levitation`
@@ -154,6 +176,7 @@ The default datapack contains the following abilities:
 * `everlastingabilities:effect/mining_fatigue`
 * `everlastingabilities:effect/nausea`
 * `everlastingabilities:effect/night_vision`
+* `everlastingabilities:effect/oozing`
 * `everlastingabilities:effect/poison`
 * `everlastingabilities:effect/regeneration`
 * `everlastingabilities:effect/resistance`
@@ -165,6 +188,8 @@ The default datapack contains the following abilities:
 * `everlastingabilities:effect/unluck`
 * `everlastingabilities:effect/water_breathing`
 * `everlastingabilities:effect/weakness`
+* `everlastingabilities:effect/weaving`
+* `everlastingabilities:effect/wind_charged`
 * `everlastingabilities:effect/wither`
 * `everlastingabilities:special/bonemealer`
 * `everlastingabilities:special/fertility`
